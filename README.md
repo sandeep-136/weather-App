@@ -2,6 +2,16 @@
 
 A single page that looks up the current weather for a city you type: temperature, a short description and the weather icon, from the OpenWeatherMap current-weather endpoint.
 
+## Add your own API key
+
+`script.js` ships with a placeholder, not a key:
+
+```js
+let apiKey = "YOUR_OPENWEATHERMAP_API_KEY"; // put your own free key here
+```
+
+Put a free OpenWeatherMap key in that line and the page works. An earlier key was committed to this repository in March; it has been replaced here, but it remains in the old commits and should be treated as public. Revoking it in the OpenWeatherMap account is the real fix.
+
 ## How to run it
 
 1. Get a free API key from [openweathermap.org](https://openweathermap.org/api).
